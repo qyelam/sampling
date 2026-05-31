@@ -40,30 +40,26 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose is to find out why turnover is happening and what changes that could be enacted to improve employee satisfaction. This requires finding factors that affect or lead to turnover intention and  ways to buffer or improve said factors.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+In an ideal world, the target population would be the former employees who have left recently, in addition to current entry and lower-level employees about to quit. The sampling frame is those I could hypothetically contact, so all current employees regardless of turnover intention (unlikely to be able to contact those who already quit). Sampling units are the individual employees and the observation units are their survey responses. Could possibly first select only the departments that are struggling with turnover, then sample only employees from those departments (2-stage sampling).
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
+1. How satisfied are you with your job? (1-7 Likert agreement)
+2. How long do you see yourself working in this position? (1-7 response different frequencies)
+3. How long do you see yourself working at this department? (1-7 response different frequencies)
+4. How long do you see yourself working at this department? (1-7 response different frequencies)
+5. List some things that negatively impact your satisfaction in this position. (Ask again for each of department and company)
+6. List some things that would improve your satisfaction while working in this position. (Ask again for each of department and company)
 ```
 
 ## Part B - Survey Evaluation:
@@ -71,7 +67,30 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Stratified probability sampling. Stratify by area, then collect 1 person age 15+. Rejective sampling.
+2. Sample size: 50,000 units (40,000 letters sent, expected 24,000 to be completed).
+3. Target population: all persons 15 years of age and older in Canada, excluding residents of the Yukon, Northwest Territories, and Nunavut, full-time residents of institutions, and residents of First Nations reserves.
+4. Sampling frame: Frame that combines landline and cellular telephone numbers from the Census and various administrative sources with Statistics Canada's dwelling frame
+5. Survey mode(s): Electronic or Computer assisted phone interview (no proxies)
+6. Timeline: Data collected 2018-09-04 to 2018-12-28
+7. Response rate: 41.9%
+8. Weights: I could not find the actual Microdata File that lists the weights. “A weighting factor is available on the microdata file:
+WGHT_PER: This is the basic weighting factor for analysis at the person level, i.e. to calculate estimates of the number of persons (non-institutionalized and aged 15 or over) having one or several given characteristics.” (From https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234)
+9. Data processing: “Processing used the SSPE set of generalized processing steps and utilities to allow subject matter and survey support staff to specify and run the processing of the survey in a timely fashion with high quality outputs.
+It used a structured environment to monitor the processing of data ensuring best practices and harmonized business processes were followed.
+Edits were performed automatically and manually at various stages of processing at macro and micro levels. They included family, consistency and flow edits. Family relationships were checked to ensure the integrity of matrix data. A series of checks were done to ensure the consistency of survey data. An example was to check the respondent age against the respondent birth date. Flow edits were used to ensure respondents followed the correct path and fix off-path situations. Error detection was done through edits programmed into the CATI system.
+The CATI data capture program allowed a valid range of codes for each question and built-in edits, and automatically follows the flow of the questionnaire.
+All survey records were subjected to computer edits throughout the course of the interview. The CATI system principally edited the flow of the questionnaire and identified out of range values. As a result, such problems were immediately resolved with the respondent. If the interviewer was unable to correctly resolve the detected errors, the interviewer bypassed the edit and forwarded the data to head office for resolution. All interviewer comments were reviewed and taken into account by head office editing.
+Head office performed the same checks as the CATI system as well as the more detailed edits discussed previously.” (From https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234)
+10. Cleaning, imputation, etc: Imputations were made from donor records and carried out in 9 steps. Details are under the “Imputation” heading on this website: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234. 
+11. Sources of error: Imperfect coverage and non-response.
+12. Limitations, known biases, etc: Relying on phones can bias who is able to respond to the survey (and excludes those without phones), as well as having an electronic survey.
+13. Link to documentation and any additional sources used
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+https://www150.statcan.gc.ca/n1/en/catalogue/45250011
+https://www23.statcan.gc.ca/imdb/p3Instr.pl?Function=assembleInstr&a=1&&lang=en&Item_Id=1183690
+https://www150.statcan.gc.ca/n1/pub/45-28-0001/2020001/article/00037-eng.htm 
+
 ```
 
 ## Rubric
